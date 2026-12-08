@@ -1,1 +1,1 @@
-These are the geometrically relaxed .xyz structures of the 27 larger-block polymer subset.
+These are the SMD Orca input files using the geometrically relaxed structures of the 27 larger-block polymer subset. The file name describes the 5-block oligomer within the name, "A-DPP-A-B-C", followed by the solvent used in the calculation.
