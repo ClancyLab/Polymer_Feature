@@ -333,8 +333,8 @@ uses it, or results from it, should cite that paper:
     Feature Selection Say About Your Physics? An Interpretability Analysis
     of Polymer Solvation Descriptors, Digital Discovery, submitted.
 
-The paper builds on
-
+The paper builds on the dataset in our group's previous work:
+    https://github.com/pclancy-lab/polymer-builder
     C. Ganley, Y. Feng, H. S. Karmakar, H. E. Katz and P. Clancy, Polym.
     Chem., 2026, 17, 1177.
 
